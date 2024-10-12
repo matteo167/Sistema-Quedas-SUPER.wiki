@@ -1,10 +1,12 @@
 ## Welcome to the Sistema-Quedas-SUPER wiki!
 
-Falls among elderly individuals can lead to signifi-
+Falls among elderly individuals can lead to signifi
 cant physical injuries, increased medical costs, and a diminished
 quality of life. In aging societies, particularly in countries
 such as Japan, Germany, and Italy, the need for effective fall
-detection systems is critical. Detecting falls automatically using
+detection systems is critical. 
+
+Detecting falls automatically using
 computer vision techniques presents a notable challenge in the
 healthcare domain. This study proposes the development of a
 fall detection system utilizing a Transformer layer with self-
@@ -12,7 +14,9 @@ attention mechanisms. Our algorithm processes a continuous
 stream of video frames and classifies whether the accumulated
 sequence of 44 frames from the video is a fall or not. We employ
 the MediaPipe Pose framework to extract skeleton key points
-for person detection. The network is then trained to learn the
+for person detection.
+
+ The network is then trained to learn the
 sequence of movements from these skeleton key points, enabling
 it to distinguish various types of movements and identify the
 temporal patterns associated with falls. To further enhance the
